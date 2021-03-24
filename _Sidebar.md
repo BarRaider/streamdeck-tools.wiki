@@ -1,10 +1,11 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
 * [Samples/Examples](Samples)
-* [Auto-populating plugin settings](Auto-populating-plugin-settings)
-* [Working with files](Working-with-files)
 * [Subscribing to events](Subscribing-to-events) 
 * [Global Settings](Global-Settings)
+* [User Settings]
+    * [Auto-populating user settings](Auto-populating-user-settings)
+    * [Receiving a filename](Receiving-a-filename)
 * []()
 * [ISDConnection Object](ISDConnection)
 * [Helper Functions](Helper-Functions)
