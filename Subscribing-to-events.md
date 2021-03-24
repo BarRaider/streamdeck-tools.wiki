@@ -55,4 +55,4 @@ public override void Dispose()
 
 ## Next Topic: [Global Settings]
 
-[Global Settings]: (Global-Settings) 
+[Global Settings]: Global-Settings
