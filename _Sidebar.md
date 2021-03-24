@@ -6,6 +6,6 @@
 * [User Settings](User-settings)
     * [Auto-populating user settings](Auto-populating-user-settings)
     * [Receiving a filename](Receiving-a-filename)
+* ~[ISDConnection Object](ISDConnection)~ (In progress)
+* ~[Helper Functions](Helper-Functions)~  (In progress)
 * [Advanced Examples](Advanced-examples)
-* [ISDConnection Object](ISDConnection)
-* [Helper Functions](Helper-Functions)
