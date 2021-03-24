@@ -8,3 +8,5 @@ List is sorted from basic to more complex plugins:
 
 
 ### **Author's website and contact information:** [https://barraider.com](https://barraider.com)
+
+## Next Topic: [Subscribing to events](Subscribing-to-events) 
