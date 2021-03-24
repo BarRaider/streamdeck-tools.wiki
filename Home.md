@@ -6,7 +6,7 @@
 
 #### **Author's website and contact information:** [https://barraider.com](https://barraider.com)  
 
-This wiki will walk you through everything you need to know to quickly create a Stream Deck plugin.
+## _This wiki will walk you through everything you need to know to quickly create a Stream Deck plugin._
 
 ## Table of contents
 * [Home](Home)
