@@ -7,4 +7,4 @@ List is sorted from basic to more complex plugins:
 4. VoiceMeeter Integration plugin: https://github.com/BarRaider/streamdeck-voicemeeter
 
 
-**Author's website and contact information:** [https://barraider.com](https://barraider.com)
+## **Author's website and contact information:** [https://barraider.com](https://barraider.com)
