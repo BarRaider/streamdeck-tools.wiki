@@ -12,13 +12,37 @@ private class PluginSettings
 ```
 In the example above, we created a property named Title, and added a JsonProperty attribute with the `PropertyName` of `title`. This means in our Payload we should have a field with the name `title`
 
-4. If you followed this for all your other properties, use the `Tools.AutoPopulateSettings()` method to Auto-populate all the properties inside your `ReceivedSettings` function:
+4. Inside your plugin implementation create an object named `settings` which is of the type `PluginSettings`:
+
+5. If you followed this for all your other properties, use the `Tools.AutoPopulateSettings()` method to Auto-populate all the properties inside your `ReceivedSettings` function:
 
 ```
 public override void ReceivedSettings(ReceivedSettingsPayload payload) 
 {
     Tools.AutoPopulateSettings(settings, payload.Settings);
 }
+```
+
+### Full Example:
+
+```
+public class MyPlugin : PluginBase
+{
+    private class PluginSettings
+    {
+        [JsonProperty(PropertyName = "title")]
+        public String Title { get; set; }
+    }
+
+    private PluginSettings settings;
+
+    ...
+    ...
+
+    public override void ReceivedSettings(ReceivedSettingsPayload payload) 
+    {
+        Tools.AutoPopulateSettings(settings, payload.Settings);
+    }
 ```
 
 You `settings` object should now auto-update every time a change is made in the Property Inspector
