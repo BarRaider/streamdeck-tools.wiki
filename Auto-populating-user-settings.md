@@ -45,4 +45,4 @@ public class MyPlugin : PluginBase
     }
 ```
 
-You `settings` object should now auto-update every time a change is made in the Property Inspector
+You `settings` object should now auto-update every time a user changes settings in the Property Inspector
