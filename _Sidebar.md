@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
-* [Basic Samples/Examples](Samples)
+* [Basic Samples/Examples](Basic-Samples)
 * [Subscribing to events](Subscribing-to-events) 
 * [Global Settings](Global-Settings)
 * [User Settings](User-settings)
