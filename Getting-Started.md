@@ -59,4 +59,4 @@ class Program
 
 
 [StreamDeck-Tools Template]: https://github.com/BarRaider/streamdeck-tools/raw/master/utils/StreamDeck-Tools%20Template.vsix
-[samples]: samples
+[samples]: Basic-Samples
