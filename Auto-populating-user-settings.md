@@ -46,3 +46,8 @@ public class MyPlugin : PluginBase
 ```
 
 You `settings` object should now auto-update every time a user changes settings in the Property Inspector
+
+### Receiving file names from the Property Inspector
+If you're using the filepicker, it's a little bit trickier to get the file name from the Property Inspector. Luckily, we simplified that too. See the next section for details.
+
+Next Topic: [Receiving a filename](Receiving-a-filename)
