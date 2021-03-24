@@ -82,3 +82,6 @@ private void SetGlobalSettings()
 }
 
 ```
+
+
+## Next Topic: [User Settings](User-settings)
