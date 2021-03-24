@@ -11,8 +11,14 @@ This wiki will walk you through everything you need to know to quickly create a 
 ## Table of contents
 * [Home](Home)
 * [Getting Started](Getting-Started)
-* [Examples](Examples)
-* [ISDConnection Object](ISDConnection)
-* [Helper Functions](Helper-Functions)
+* [Basic Samples/Examples](Samples)
+* [Subscribing to events](Subscribing-to-events) 
+* [Global Settings](Global-Settings)
+* [User Settings](User-settings)
+    * [Auto-populating user settings](Auto-populating-user-settings)
+    * [Receiving a filename](Receiving-a-filename)
+* ~[ISDConnection Object](ISDConnection)~ (In progress)
+* ~[Helper Functions](Helper-Functions)~  (In progress)
+* [Advanced Examples](Advanced-examples)
 
 ## Next Topic: [Getting Started](Getting-Started)
