@@ -3,7 +3,7 @@
 * [Samples/Examples](Samples)
 * [Subscribing to events](Subscribing-to-events) 
 * [Global Settings](Global-Settings)
-* [User Settings]
+* [User Settings](User-settings)
     * [Auto-populating user settings](Auto-populating-user-settings)
     * [Receiving a filename](Receiving-a-filename)
 * []()
